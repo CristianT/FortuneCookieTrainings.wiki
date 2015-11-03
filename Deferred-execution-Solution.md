@@ -83,11 +83,14 @@ Executing functions:
 * ToArray
 * Count
 * Any
-* ... in general functions that return a single item
-There is also lazy execution (ForEach) and eager evaluation (Sort, OrderBy...) where all the items of the collection have to be retrieved to give a reply.
+* ...in general functions that return a single item
+<br>
+There is also lazy execution or deferred streaming (ForEach) and eager evaluation or deferred non-streaming (Sort, OrderBy...) where all the items of the collection have to be retrieved to give a reply.<br>
+<br>
+[https://msdn.microsoft.com/en-us/library/bb882641.aspx](https://msdn.microsoft.com/en-us/library/bb882641.aspx)<br>
 
 ***
 
 4<br>
-The most benefit is obtained when accessing big volumes of data or data from sources with a high return latency, but specially when filtering results.<br>
+The most benefit is obtained when accessing big volumes of data or data from sources with a high return latency, but specially when chaining filters.<br>
 
