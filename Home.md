@@ -11,5 +11,5 @@ Wiki pages:<br>
  * [Solution](https://github.com/CristianT/FortuneCookieTrainings/wiki/Deferred-execution-Solution)
 * DisposingObjects: Explains briefly the dispose pattern and how to dispose safely.<br>
 Wiki pages:<br>
- * [Guide](https://github.com/CristianT/FortuneCookieTrainings/wiki/Deferred-execution-guide)
+ * [Guide](https://github.com/CristianT/FortuneCookieTrainings/wiki/Disposing-Objects-Guide)
  * [Solution](https://github.com/CristianT/FortuneCookieTrainings/wiki/Disposing-Objects-Solution)
