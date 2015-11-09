@@ -77,13 +77,13 @@ Deferred functions:
 * Where
 * Skip
 * Take
-* ... in general, functions that return an IEnumerable
+* ... in general, functions that return an IEnumerable<br>
 Executing functions:
 * ToList
 * ToArray
 * Count
 * Any
-* ...in general functions that return a single item
+* ...in general functions that return a single item<br>
 <br>
 There is also lazy execution or deferred streaming (ForEach) and eager evaluation or deferred non-streaming (Sort, OrderBy...) where all the items of the collection have to be retrieved to give a reply.<br>
 <br>
